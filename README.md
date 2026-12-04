@@ -20,7 +20,6 @@ Thank you to the al-folio authors for making this template freely available.
 | Publications              | `_bibliography/papers.bib`                                   |
 | News items                | `_news/`                                                     |
 | Projects                  | `_projects/`                                                 |
-| CV page and PDF           | `_data/cv.yml` (the PDF is re-rendered by the "Render a CV" workflow) |
 | Email, LinkedIn, GitHub   | `_data/socials.yml`                                          |
 
 The full al-folio documentation is in [`docs/`](docs/), starting with [`docs/QUICKSTART.md`](docs/QUICKSTART.md) and [`docs/CUSTOMIZE.md`](docs/CUSTOMIZE.md).
