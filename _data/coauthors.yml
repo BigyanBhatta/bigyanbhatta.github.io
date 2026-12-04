@@ -1,0 +1,5 @@
+# Map co-author last names to their pages so they are linked on the publications page.
+# Example:
+# "paudel":
+#   - firstname: ["Danda Pani", "D. P.", "D."]
+#     url: https://example.com
