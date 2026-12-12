@@ -6,8 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Bigyan
 middle_name:
 last_name: Bhatta
-contact_note: >
-  Email is the best way to reach me. I am open to PhD opportunities in computer vision, 3D vision, and multimodal / vision-language learning starting Fall 2027.
+contact_note: # left empty: no note under the contact icons
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Bigyan Bhatta, researcher in 3D vision and vision-language understanding at NAAMII (PUSHVIC Lab), Kathmandu, Nepal.
 footer_text: >
