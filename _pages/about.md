@@ -6,8 +6,8 @@ subtitle: Independent researcher · Kathmandu, Nepal
 
 profile:
   align: right
-  image: prof_pic.png
-  image_circular: true # crops the image to make it circular
+  image: prof_pic.jpg
+  image_circular: false
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
