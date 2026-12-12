@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - al-folio-site # TEMP: preview build, remove after review
   pull_request:
     branches:
       - main
@@ -58,3 +59,9 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: _site
+      - name: TEMP preview build (not published) 🔍
+        if: github.ref == 'refs/heads/al-folio-site'
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: _site
+          branch: preview-build
