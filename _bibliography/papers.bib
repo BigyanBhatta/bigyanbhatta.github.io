@@ -1,13 +1,24 @@
 ---
 ---
 
-@misc{khanal2026scenebench,
-  abbr         = {ECCV},
+@inproceedings{khanal2027scenebench,
+  abbr         = {3DV},
   bibtex_show  = {true},
   selected     = {true},
   title        = {SceneBench: A Hierarchical Benchmark for Vision-Language Understanding of 3D Scenes},
   author       = {Khanal, A. and Acharya, P. and Kapali, S. and Poudel, R. and Bhatta, B. and Paudel, P. and Rameau, F. and Paudel, D. P.},
+  booktitle    = {International Conference on 3D Vision (3DV)},
+  year         = {2027},
+  abstract     = {Benchmark of photorealistic 3D scenes reconstructed with Gaussian Splatting and densely annotated with over 183K hierarchical nodes (scenes, rooms, functional areas, object groups, objects). Three evaluation tasks expose substantial gaps in the spatial and compositional reasoning of VLMs.}
+}
+
+@unpublished{bhatta2026samefirst,
+  abbr         = {Manuscript},
+  selected     = {true},
+  title        = {Same First Image, Different Geometry: A Forced-Perspective Test of Multi-View Vision-Language Models},
+  author       = {Bhatta, B.},
+  note         = {Manuscript},
   year         = {2026},
-  note         = {Submitted to ECCV 2026},
-  abstract     = {Introduces a benchmark for vision-language understanding of photorealistic 3D scenes reconstructed with Gaussian Splatting and densely annotated with over 183K hierarchical nodes spanning scenes, rooms, functional areas, object groups, and individual objects. Three evaluation tasks expose substantial gaps in the spatial and compositional reasoning of vision-language models.}
+  pdf          = {same-first-image-different-geometry.pdf},
+  abstract     = {Uses forced perspective to keep the first image pixel-identical while the other views reveal that an object moved in depth. Gemini models notice the move ("close" to "far" on 63 of 76 layouts, never the reverse), yet their distance estimates recover little of it, and resampling the same input moves those estimates about as often as the change of scene does.}
 }
