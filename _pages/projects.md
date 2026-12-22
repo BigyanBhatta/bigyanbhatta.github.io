@@ -25,3 +25,16 @@ nav_order: 3
 </figure>
 
 A chair is complete in itself, yet part of a dining set, which is part of a room. Arthur Koestler called such things *holons*: wholes and parts at once. HolonSplat searches a 3D scene the same way: ask for a chair, the dining area or the whole room.
+
+## SceneEdit
+
+<p class="project-subtitle">Object-level editing of 3D Gaussian Splatting scenes · 2026</p>
+
+<figure class="project-demo">
+  <video autoplay loop muted playsinline width="1280" height="720" poster="{{ '/assets/video/sceneedit.jpg' | relative_url }}" aria-label="SceneEdit demo: an armchair is copied, turned and moved in an apartment, then a cafe stool is painted and enlarged and its neighbour removed">
+    <source src="{{ '/assets/video/sceneedit.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <figcaption>Scenes from the <a href="https://huggingface.co/datasets/spatialverse/InteriorGS">InteriorGS</a> dataset.</figcaption>
+</figure>
+
+Pick an object in a 3D scene, then copy, turn, move, repaint, resize or remove it. Whatever rests on it comes along, and the floor it leaves behind is filled in.
