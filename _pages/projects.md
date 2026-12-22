@@ -25,3 +25,5 @@ nav_order: 3
 </figure>
 
 HolonSplat searches a 3D scene by text at any level of detail: a single object, a group of objects, a functional area or a whole room. It ties each Gaussian to a node of the scene's annotated SceneBench hierarchy and keeps exact text features for every node, so no per-scene training is needed. On SceneBench referring expressions, it is about 1.8 times as accurate as my earlier version, which compressed those features with a per-scene autoencoder. An interactive viewer highlights the matches in 3D.
+
+The name comes from *holon*, a word Arthur Koestler coined in 1967 from the Greek *holos* (whole) and the ending *-on* (a part, as in proton). A holon is a whole and a part at once. A chair is complete in itself, yet it belongs to a dining set, the set to a dining area, and the area to a room. Which one we see depends on how closely we look, so HolonSplat lets a search look at any level.
