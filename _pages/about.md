@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Independent researcher · Kathmandu, Nepal
+subtitle: Computer Vision Researcher · Kathmandu, Nepal
 
 profile:
   align: right
