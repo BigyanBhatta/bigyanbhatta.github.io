@@ -19,9 +19,7 @@ latest_posts:
   enabled: false
 ---
 
-I work on 3D scene understanding and on how vision–language models reason about space. My goal is robots that notice when their picture of a scene is wrong, work out why, and correct it before acting.
-
-Since September 2026 I have been an independent researcher, testing whether multi-view models use the views beyond the first. Before that I was at NAAMII's PUSHVIC Lab (2025–2026), working with Dr. Danda Pani Paudel (INSAIT, ETH Zürich) and Prof. François Rameau (SUNY Korea). There I co-designed the existence and spatial questions for SceneBench, a hierarchical benchmark of 3D scenes accepted at 3DV 2027, and worked on its referring expressions.
+I study how vision–language models understand 3D space. At NAAMII's PUSHVIC Lab (2025–2026), working with Dr. Danda Pani Paudel (INSAIT, ETH Zürich) and Prof. François Rameau (SUNY Korea), I co-designed tasks for SceneBench, a hierarchical benchmark of 3D scenes accepted at 3DV 2027. Since September 2026, I have been testing independently whether multi-view models use the views beyond the first.
 
 <style>
   /* Desktop: start the photo level with the name, not below it */
