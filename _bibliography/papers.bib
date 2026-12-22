@@ -19,5 +19,6 @@
   journal      = {Manuscript},
   year         = {2026},
   preview      = {forced-perspective.png},
-  abstract     = {Uses forced perspective to keep the first image pixel-identical while the other views reveal that an object moved in depth. Gemini models notice the move ("close" to "far" on 63 of 76 layouts, never the reverse), yet their distance estimates recover little of it, and resampling the same input moves those estimates about as often as the change of scene does.}
+  code         = {https://github.com/BigyanBhatta/multiview-paired-worlds},
+  abstract     = {Keeps the first image pixel-identical while the other views reveal that an object has moved. On the 76 layouts where the correct answer changes from "close" to "far", Gemini 3.8 Flash makes the switch on 63 and Gemini 3.1 Pro on 60; neither switches in reverse. Even when they answer "far", many of their distance estimates (27 of 67 and 19 of 65) still fall below 30 cm, the prompt's approximate boundary for "close".}
 }
