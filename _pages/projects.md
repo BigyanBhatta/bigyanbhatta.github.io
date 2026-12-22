@@ -24,6 +24,4 @@ nav_order: 3
   <figcaption>Scene from the <a href="https://huggingface.co/datasets/spatialverse/InteriorGS">InteriorGS</a> dataset.</figcaption>
 </figure>
 
-Text search in 3D scenes, from a single object to a whole room.
-
-A *holon* (Arthur Koestler, 1967) is a whole and a part at once: a chair is complete in itself, yet part of a dining set, which is part of a room.
+A chair is complete in itself, yet part of a dining set, which is part of a room. Arthur Koestler called such things *holons*: wholes and parts at once. HolonSplat searches a 3D scene the same way: ask for a chair, the dining area or the whole room.
