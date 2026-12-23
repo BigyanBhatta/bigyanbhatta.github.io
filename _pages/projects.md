@@ -30,13 +30,13 @@ A chair is complete in itself, yet part of a dining set, which is part of a room
 
 Each Gaussian is linked to its place in the scene's SceneBench hierarchy of objects, groups, zones and rooms. A query is compared with the text descriptions at the chosen level, so no per-scene training is needed.
 
-## 2. SceneEdit
+## 2. EditScene
 
-<p class="project-subtitle">Object-level editing of 3D Gaussian Splatting scenes · 2026</p>
+<p class="project-subtitle">Object-level editing of 3D Gaussian Splatting scenes · 2026 · <a href="https://github.com/BigyanBhatta/EditScene">Code</a></p>
 
 <figure class="project-demo">
-  <video autoplay loop muted playsinline width="1280" height="720" poster="{{ '/assets/video/sceneedit.jpg' | relative_url }}" aria-label="SceneEdit demo: an armchair is copied, turned and moved in an apartment, then a cafe stool is painted and enlarged and its neighbour removed">
-    <source src="{{ '/assets/video/sceneedit.mp4' | relative_url }}" type="video/mp4">
+  <video autoplay loop muted playsinline width="1280" height="720" poster="{{ '/assets/video/editscene.jpg' | relative_url }}" aria-label="EditScene demo: an armchair is copied, turned and moved in an apartment, then a cafe stool is painted and enlarged and its neighbour removed">
+    <source src="{{ '/assets/video/editscene.mp4' | relative_url }}" type="video/mp4">
   </video>
   <figcaption>Scenes from the <a href="https://huggingface.co/datasets/spatialverse/InteriorGS">InteriorGS</a> dataset.</figcaption>
 </figure>
