@@ -20,7 +20,7 @@ nav_order: 3
 <p class="project-subtitle">Hierarchical language fields for 3D Gaussian Splatting · 2026 – present</p>
 
 <figure class="project-demo">
-  <video autoplay loop muted playsinline width="1280" height="720" poster="{{ '/assets/video/holonsplat.jpg' | relative_url }}" aria-label="HolonSplat demo: text searches highlight a room, a dining area, a bed and chairs in a 3D apartment">
+  <video autoplay loop muted playsinline width="1280" height="720" poster="{{ '/assets/video/holonsplat.jpg' | relative_url }}" aria-label="HolonSplat demo: text searches in a 3D apartment highlight the dining chairs, the wine cabinet, the dining area, an armchair, the TV area and the whole room">
     <source src="{{ '/assets/video/holonsplat.mp4' | relative_url }}" type="video/mp4">
   </video>
   <figcaption>Scene from the <a href="https://huggingface.co/datasets/spatialverse/InteriorGS">InteriorGS</a> dataset.</figcaption>
