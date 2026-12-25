@@ -3,3 +3,11 @@
 # "paudel":
 #   - firstname: ["Danda Pani", "D. P.", "D."]
 #     url: https://example.com
+
+"paudel":
+  - firstname: ["Danda Pani", "D. P."]
+    url: https://vision.insait.ai/people/danda-paudel/
+
+"rameau":
+  - firstname: ["François", "Francois", "F."]
+    url: https://frameau.xyz
