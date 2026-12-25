@@ -24,7 +24,7 @@ Each Gaussian is linked to its place in the scene's SceneBench hierarchy of obje
 
 {{ include.heading | default: '##' }} 2. EditScene
 
-<p class="project-subtitle">Object-level editing of 3D Gaussian Splatting scenes · 2026 · <a href="https://github.com/BigyanBhatta/EditScene">Code</a></p>
+<p class="project-subtitle">Object-level editing of 3D Gaussian Splatting scenes · 2026</p>
 
 <figure class="project-demo">
   <video autoplay loop muted playsinline width="1280" height="720" poster="{{ '/assets/video/editscene.jpg' | relative_url }}" aria-label="EditScene demo: an armchair is copied, turned and moved in an apartment, then a cafe stool is painted and enlarged and its neighbour removed">
